@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTech | Student Registration</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">EduTech</a>
+            <div class="navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="register.html">Register</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5" style="max-width: 700px;">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white text-center py-3">
+                <h3 class="mb-0">Online Registration Form</h3>
+            </div>
+            <div class="card-body p-4">
+                
+                <div id="successAlert" class="alert alert-success alert-dismissible fade show d-none" role="alert">
+                    <strong>Success!</strong> Your online registration has been received successfully. Our admissions panel will contact you shortly via email.
+                    <button type="button" class="btn-close" onclick="closeAlert()"></button>
+                </div>
+
+                <form id="registrationForm" onsubmit="handleRegistration(event)">
+                    <div class="mb-3">
+                        <label class="form-label">Full Student Name *</label>
+                        <input type="text" class="form-control" required>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Email Address *</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Mobile Number *</label>
+                            <input type="tel" class="form-control" required pattern="[0-9]{10}" title="Please enter 10 digit phone number">
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label d-block">Gender *</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="gender" id="male" value="Male" required>
+                            <label class="form-check-label" for="male">Male</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="gender" id="female" value="Female">
+                            <label class="form-check-label" for="female">Female</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="gender" id="other" value="Other">
+                            <label class="form-check-label" for="other">Other</label>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Select Course *</label>
+                            <select class="form-select" required>
+                                <option value="" selected disabled>Choose Program...</option>
+                                <option>Web Development Blueprint</option>
+                                <option>Python Core & Advanced</option>
+                                <option>Data Science & Analytics</option>
+                                <option>AI & Machine Learning</option>
+                                <option>Java Enterprise Architecture</option>
+                                <option>Cloud Infrastructure (AWS/Azure)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Highest Qualification *</label>
+                            <input type="text" class="form-control" placeholder="e.g., B.Tech / BCA / MCA" required>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Residential Address *</label>
+                        <textarea class="form-control" rows="3" required></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Upload Latest Resume / Academic Transcript</label>
+                        <input class="form-control" type="file" id="formFile">
+                    </div>
+
+                    <div class="mb-4 form-check">
+                        <input type="checkbox" class="form-check-input" id="termsCheck" required>
+                        <label class="form-check-label" for="termsCheck">I agree to the specified institutional terms and academic conditions.</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">Submit Form Registration</button>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function handleRegistration(event) {
+            event.preventDefault(); // Prevents standard page refresh behavior
+            document.getElementById('successAlert').classList.remove('d-none'); // Reveal alert
+            document.getElementById('registrationForm').reset(); // Empty all input parameters
+            window.scrollTo({top: 0, behavior: 'smooth'}); // Smooth scroll to notice area
+        }
+
+        function closeAlert() {
+            document.getElementById('successAlert').classList.add('d-none');
+        }
+    </script>
+
+</body>
+</html>

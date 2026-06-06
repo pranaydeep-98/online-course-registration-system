@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTech Institute | Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="download.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top me-2 rounded">
+                EduTech
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary text-white ms-2 px-3" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">EduTech Training Institute</h1>
+            <p class="lead">Empowering Minds, Shaping Brighter Futures</p>
+            <p class="mb-4">Access premium industry-vetted tech courses and fast-track your engineering career.</p>
+            <a href="courses.html" class="btn btn-warning btn-lg fw-bold">Explore Courses</a>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <h2 class="text-center mb-4">Featured Courses</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=400&q=80" class="card-img-top course-card-img" alt="Web Dev">
+                    <div class="card-body">
+                        <h5 class="card-title">Web Development</h5>
+                        <p class="card-text text-muted mb-1">Duration: 12 Weeks</p>
+                        <p class="card-text text-primary fw-bold">Fee: ₹15,000</p>
+                        <a href="register.html" class="btn btn-outline-primary w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=400&q=80" class="card-img-top course-card-img" alt="Python">
+                    <div class="card-body">
+                        <h5 class="card-title">Python Programming</h5>
+                        <p class="card-text text-muted mb-1">Duration: 6 Weeks</p>
+                        <p class="card-text text-primary fw-bold">Fee: ₹8,000</p>
+                        <a href="register.html" class="btn btn-outline-primary w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=400&q=80" class="card-img-top course-card-img" alt="Data Science">
+                    <div class="card-body">
+                        <h5 class="card-title">Data Science</h5>
+                        <p class="card-text text-muted mb-1">Duration: 16 Weeks</p>
+                        <p class="card-text text-primary fw-bold">Fee: ₹25,000</p>
+                        <a href="register.html" class="btn btn-outline-primary w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="data:image/jpeg;base64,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" class="card-img-top course-card-img" alt="AI ML">
+                    <div class="card-body">
+                        <h5 class="card-title">AI & Machine Learning</h5>
+                        <p class="card-text text-muted mb-1">Duration: 20 Weeks</p>
+                        <p class="card-text text-primary fw-bold">Fee: ₹30,000</p>
+                        <a href="register.html" class="btn btn-outline-primary w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=400&q=80" class="card-img-top course-card-img" alt="Java">
+                    <div class="card-body">
+                        <h5 class="card-title">Java Programming</h5>
+                        <p class="card-text text-muted mb-1">Duration: 8 Weeks</p>
+                        <p class="card-text text-primary fw-bold">Fee: ₹10,000</p>
+                        <a href="register.html" class="btn btn-outline-primary w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?auto=format&fit=crop&w=400&q=80" class="card-img-top course-card-img" alt="Cloud">
+                    <div class="card-body">
+                        <h5 class="card-title">Cloud Computing</h5>
+                        <p class="card-text text-muted mb-1">Duration: 10 Weeks</p>
+                        <p class="card-text text-primary fw-bold">Fee: ₹18,000</p>
+                        <a href="register.html" class="btn btn-outline-primary w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">What Our Students Say</h2>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner text-center max-width-700 mx-auto">
+                    <div class="carousel-item active">
+                        <blockquote class="blockquote">
+                            <p class="mb-3">"The Web Development bootcamp changed my life. I went from zero coding skills to landing an SDE internship within months!"</p>
+                            <footer class="blockquote-footer">Amit Sharma</footer>
+                        </blockquote>
+                    </div>
+                    <div class="carousel-item">
+                        <blockquote class="blockquote">
+                            <p class="mb-3">"Excellent faculty support. The practical assignments in the Data Science module gave me high confidence during company interviews."</p>
+                            <footer class="blockquote-footer">Priya Patel</footer>
+                        </blockquote>
+                    </div>
+                    <div class="carousel-item">
+                        <blockquote class="blockquote">
+                            <p class="mb-3">"The Cloud Computing course syllabus perfectly aligns with industry certifications. Highly recommend EduTech!"</p>
+                            <footer class="blockquote-footer">Rahul Verma</footer>
+                        </blockquote>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Student Login</h5>
+                    <button type="button" class="btn-close" data-bs-shadow="none" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-control" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Sign In</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="py-4 mt-auto">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <h5>EduTech Training Institute</h5>
+                    <p class="mb-1">123, Main Academic Road, Tech Park, Hyderabad, India</p>
+                    <p class="mb-1">Phone: +91 98765 43210</p>
+                    <p>Email: contact@edutech.edu</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h5>Connect With Us</h5>
+                    <a href="#" class="me-3">Facebook</a>
+                    <a href="#" class="me-3">LinkedIn</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center text-muted">
+                <small>&copy; 2026 EduTech Institute. All rights reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
